@@ -60,7 +60,11 @@ export default async function middleware(request: Request) {
     return new Response('Missing DEPLOY_HOOK_URL', { status: 500 })
   }
 
-  await fetch(deployHookUrl, { method: 'POST' })
+  const response = await fetch(deployHookUrl, { method: 'POST' })
+
+  if (!response.ok) {
+    return new Response('Deploy hook failed', { status: 502 })
+  }
 
   return new Response('OK')
 }

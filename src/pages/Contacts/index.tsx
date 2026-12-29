@@ -4,15 +4,11 @@ import {
   InstagramLogoIcon,
   WhatsappLogoIcon,
 } from '@phosphor-icons/react/ssr'
-import { useEffect, useState } from 'react'
-import { Cookies, getCookieConsentValue } from 'react-cookie-consent'
+import { Cookies } from 'react-cookie-consent'
 import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
-import {
-  COOKIE_CONSENT_EVENT,
-  COOKIE_NAME,
-} from '../../components/CookieBanner'
 import Label from '../../components/Label'
+import { COOKIE_NAME, useCookieConsent } from '../../contexts/CookieConsent'
 
 const WHATSAPP_HREF = 'https://wa.me/351927350019'
 const EMAIL = 'ospetsdaines@gmail.com'
@@ -21,30 +17,13 @@ const MAPS_URL = 'https://maps.app.goo.gl/YzGZmehdjhm61MWg7'
 const MAPS_EMBED_SRC =
   'https://maps-api-ssl.google.com/maps?hl=pt-PT&ll=38.736264,-9.267537&output=embed&q=38.736266,-9.267587&z=15'
 
-function mapAllowed() {
-  if (import.meta.env.SSR) {
-    return false
-  }
-
-  return getCookieConsentValue(COOKIE_NAME) === 'true'
-}
-
 export default function Contacts() {
   const t = useTranslations()
-  const [mapConsent, setMapConsent] = useState(mapAllowed)
-
-  useEffect(() => {
-    function sync() {
-      setMapConsent(mapAllowed())
-    }
-
-    window.addEventListener(COOKIE_CONSENT_EVENT, sync)
-    return () => window.removeEventListener(COOKIE_CONSENT_EVENT, sync)
-  }, [])
+  const { consent, setConsent } = useCookieConsent()
 
   function acceptCookies() {
     Cookies.set(COOKIE_NAME, 'true', { expires: 365 })
-    window.dispatchEvent(new Event(COOKIE_CONSENT_EVENT))
+    setConsent('true')
   }
 
   return (
@@ -136,7 +115,7 @@ export default function Contacts() {
             </Button>
           </div>
         </div>
-        {mapConsent ? (
+        {consent === 'true' ? (
           <iframe
             title={t('contact.mapTitle')}
             src={MAPS_EMBED_SRC}

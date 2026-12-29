@@ -4,7 +4,6 @@ import { useTranslations } from 'use-intl'
 import { useLocale } from '../../hooks/useLocale'
 import { pagePath } from '../../routes/paths'
 import ErrorMessage from '../ErrorMessage'
-import Nav from '../Header/Nav'
 
 function ServerErrorContent() {
   const t = useTranslations()
@@ -16,16 +15,13 @@ function ServerErrorContent() {
     <>
       <title>{t('meta.serverError.title')}</title>
       <meta name="robots" content="noindex" />
-      <Nav hideLinks />
-      <main id="main-content" className="flex flex-1 flex-col">
-        <ErrorMessage
-          eyebrow={t('error.serverError.eyebrow')}
-          heading={t('error.serverError.heading')}
-          body={t('error.serverError.body')}
-          homePath={homePath}
-          showHomeLink={pathname !== homePath}
-        />
-      </main>
+      <ErrorMessage
+        eyebrow={t('error.serverError.eyebrow')}
+        heading={t('error.serverError.heading')}
+        body={t('error.serverError.body')}
+        homePath={homePath}
+        showHomeLink={pathname !== homePath}
+      />
     </>
   )
 }
