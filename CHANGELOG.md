@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.6](https://github.com/dippas/pets-da-ines/compare/v1.8.5...v1.8.6) (2026-12-29)
+
+### Bug Fixes
+
+* **site:** small bug fixes ([#43](https://github.com/dippas/pets-da-ines/issues/43)) ([b93412e](https://github.com/dippas/pets-da-ines/commit/b93412e6adb153473c6124fa2f4a1c9a3365b7ea))
+
 ## [1.8.5](https://github.com/dippas/pets-da-ines/compare/v1.8.4...v1.8.5) (2026-12-29)
 
 ### Chores
