@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.5](https://github.com/dippas/pets-da-ines/compare/v1.8.4...v1.8.5) (2026-12-29)
+
+### Chores
+
+* **deps:** update dependencies to latest majors ([#42](https://github.com/dippas/pets-da-ines/issues/42)) ([8b14e8f](https://github.com/dippas/pets-da-ines/commit/8b14e8f9f0dc9ea09aaad41a089c38d44769023e))
+
 ## [1.8.4](https://github.com/dippas/pets-da-ines/compare/v1.8.3...v1.8.4) (2026-11-20)
 
 ### Bug Fixes
