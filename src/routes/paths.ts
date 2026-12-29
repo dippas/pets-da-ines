@@ -25,17 +25,3 @@ export function pageForPath(pathname: string): PageKey | null {
   }
   return null
 }
-
-export function switchLocalePath(pathname: string): string {
-  for (const { pt, en } of Object.values(PAGE_PATHS)) {
-    if (pathname === pt) {
-      return en
-    }
-    if (pathname === en) {
-      return pt
-    }
-  }
-  return pathname.startsWith('/en')
-    ? pathname.slice(3) || '/'
-    : `/en${pathname}`
-}

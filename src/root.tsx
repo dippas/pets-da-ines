@@ -15,6 +15,7 @@ import {
 import { IntlProvider } from 'use-intl'
 import CookieBanner from './components/CookieBanner'
 import PageMeta from './components/PageMeta'
+import { CookieConsentProvider } from './contexts/CookieConsent'
 import { useLocale } from './hooks/useLocale'
 import { messages } from './i18n/messages'
 import { pageForPath } from './routes/paths'
@@ -78,8 +79,10 @@ export default function Root() {
       timeZone="Europe/Lisbon"
     >
       <PageMeta page={page} />
-      <Outlet />
-      <CookieBanner />
+      <CookieConsentProvider>
+        <Outlet />
+        <CookieBanner />
+      </CookieConsentProvider>
       <Analytics />
     </IntlProvider>
   )

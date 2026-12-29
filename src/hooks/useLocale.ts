@@ -1,6 +1,6 @@
 import { useLocation } from 'react-router'
 import { defaultLanguage, type SupportedLanguage } from '../i18n'
-import { switchLocalePath } from '../routes/paths'
+import { pageForPath, pagePath } from '../routes/paths'
 
 const EN_PREFIX = '/en'
 
@@ -13,5 +13,9 @@ export function useLocale(): SupportedLanguage {
 
 export function useLanguageSwitchPath(): string {
   const { pathname } = useLocation()
-  return switchLocalePath(pathname)
+  const locale = useLocale()
+  return pagePath(
+    pageForPath(pathname) ?? 'home',
+    locale === 'en' ? 'pt' : 'en',
+  )
 }

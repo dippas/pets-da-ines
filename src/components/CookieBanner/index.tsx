@@ -1,19 +1,19 @@
-import CookieConsent from 'react-cookie-consent'
+import CookieConsent, { VISIBILITY_OPTIONS } from 'react-cookie-consent'
 import { useTranslations } from 'use-intl'
-
-export const COOKIE_NAME = 'cookie-consent'
-export const COOKIE_CONSENT_EVENT = 'cookie-consent-change'
-
-function notify() {
-  window.dispatchEvent(new Event(COOKIE_CONSENT_EVENT))
-}
+import { COOKIE_NAME, useCookieConsent } from '../../contexts/CookieConsent'
 
 export default function CookieBanner() {
   const t = useTranslations()
+  const { consent, setConsent } = useCookieConsent()
 
   return (
     <CookieConsent
       location="bottom"
+      visible={
+        consent === undefined
+          ? VISIBILITY_OPTIONS.BY_COOKIE_VALUE
+          : VISIBILITY_OPTIONS.HIDDEN
+      }
       cookieName={COOKIE_NAME}
       cookieValue="true"
       declineCookieValue="false"
@@ -33,8 +33,8 @@ export default function CookieBanner() {
       buttonWrapperClasses="flex shrink-0 gap-3"
       buttonClasses="btn-base btn-solid"
       declineButtonClasses="btn-base btn-outline"
-      onAccept={notify}
-      onDecline={notify}
+      onAccept={() => setConsent('true')}
+      onDecline={() => setConsent('false')}
     >
       {t('common.cookieBanner.text')}
     </CookieConsent>
