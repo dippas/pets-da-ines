@@ -99,6 +99,27 @@
       "heading": "What owners say",
       "quotes": [
         {
+          "quote": "Mia is a very selective cat about who she likes, and she immediately bonded with Inês 😊",
+          "author": "Beth Gum",
+          "rating": 5,
+          "date": "September 2026",
+          "url": "https://goo.gl/maps/ros7NuwyKij81tb89"
+        },
+        {
+          "quote": "Inês has been looking after our cat whenever we need to travel and, if it were possible to give more than 5 stars, it would be more than deserved! Our cat got used to her very easily, and you can tell she feels comfortable and safe in her company. We always receive lots of photos and videos during the visits, which puts our minds at ease. We recommend Inês without any hesitation!",
+          "author": "Filipe Guedes",
+          "rating": 5,
+          "date": "September 2026",
+          "url": "https://goo.gl/maps/HqYMukx2fNooAXex5"
+        },
+        {
+          "quote": "Inês was so great taking care of our Linda. Constant updates and lots of love. From the first meeting to pick up everything went so smoothly. We couldn’t recommend her more!\nThank you so much Inês!!!!",
+          "author": "Andrew",
+          "rating": 5,
+          "date": "September 2026",
+          "url": "https://goo.gl/maps/F9KfsYDc666AR5nKA"
+        },
+        {
           "quote": "Finding someone completely trustworthy to look after our furry ones when we go on holiday isn't always easy, but I was lucky enough to find the perfect person. During my time away, I go on holiday with complete peace of mind because I know they're left in the best possible hands. Inês is exemplary in her dedication, extraordinarily responsible, caring and attentive to every detail of their routine and wellbeing. More than that, she stands out for the genuine warmth, love and gentleness with which she treats my dog and my two cats. She truly cares for them as if they were her own. She is, without a doubt, among the best in the field, and I recommend her work with complete confidence to anyone looking for an excellent, human and fully trustworthy service.\nThank you, dear Inês ♥️\nBig kisses from Leonardo, Frederico and Léia. 😘😘😘😘",
           "author": "Rosário Brandão",
           "rating": 5,
@@ -225,7 +246,7 @@
           "url": "https://maps.app.goo.gl/DQ4kCwjeGGHACavH8"
         }
       ],
-      "translatedNotice": "Reviews translated from the original Portuguese.",
+      "translatedNotice": "Some reviews are translated from Portuguese.",
       "readMore": "Read more",
       "readLess": "Read less",
       "viewOnGoogle": "View on Google"
