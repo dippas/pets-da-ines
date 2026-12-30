@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.12](https://github.com/dippas/pets-da-ines/compare/v1.8.11...v1.8.12) (2026-12-30)
+
+### Refactoring
+
+* **contact:** keep contact details in one file ([#49](https://github.com/dippas/pets-da-ines/issues/49)) ([00221ef](https://github.com/dippas/pets-da-ines/commit/00221ef2b0cc726603dc2c6a491f4be8933110dd))
+
 ## [1.8.11](https://github.com/dippas/pets-da-ines/compare/v1.8.10...v1.8.11) (2026-12-30)
 
 ### Performance Improvements
