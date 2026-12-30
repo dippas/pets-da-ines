@@ -29,7 +29,6 @@ export default function TestimonialQuote({ quote }: { quote: string }) {
       </p>
       {canExpand && (
         <Button
-          variant="bare"
           onClick={() => setExpanded((value) => !value)}
           ariaExpanded={expanded}
           className="mt-2 text-sm font-semibold text-gold hover:text-cream"

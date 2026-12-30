@@ -54,7 +54,7 @@ export default function Home() {
           <p className="mb-4 text-lg prose">{t('home.body1')}</p>
           <p className="mb-6 text-base prose">{t('home.body2')}</p>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Button to={WHATSAPP_HREF} className="flex-1">
+            <Button variant="solid" to={WHATSAPP_HREF} className="flex-1">
               {t('common.cta.freeAssessment')}
             </Button>
             <Button to={servicesPath} variant="outline" className="flex-1">
@@ -79,7 +79,9 @@ export default function Home() {
             {t('home.body2')}
           </p>
           <div className="flex flex-wrap gap-4">
-            <Button to={WHATSAPP_HREF}>{t('common.cta.freeAssessment')}</Button>
+            <Button variant="solid" to={WHATSAPP_HREF}>
+              {t('common.cta.freeAssessment')}
+            </Button>
             <Button to={servicesPath} variant="outline">
               {t('common.cta.seeServices')}
             </Button>
@@ -179,7 +181,6 @@ export default function Home() {
                     <span className="sr-only">{item.rating}/5</span>
                     <Button
                       to={item.url}
-                      variant="bare"
                       className="text-xs text-off-white-strong hover:text-off-white hover:underline"
                     >
                       {item.date}

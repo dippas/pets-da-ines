@@ -35,7 +35,7 @@ export default function Button({
   ariaExpanded,
   ariaControls,
   children,
-  variant = 'solid',
+  variant = 'bare',
   className: extraClassName,
 }: ButtonProps) {
   const className = cn('btn-base', variants[variant], extraClassName)

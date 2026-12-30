@@ -41,7 +41,6 @@ export default function Contacts() {
       <div className="mb-4 grid gap-4 sm:grid-cols-3">
         <Button
           to={WHATSAPP_HREF}
-          variant="bare"
           className="contact-card relative overflow-hidden rounded-3xl bg-navy text-cream"
         >
           <span className="pointer-events-none absolute -top-11 -right-11 size-36 rounded-full border border-gold-ring" />
@@ -62,11 +61,7 @@ export default function Contacts() {
           </span>
         </Button>
 
-        <Button
-          to={`mailto:${EMAIL}`}
-          variant="bare"
-          className="card contact-card text-ink"
-        >
+        <Button to={`mailto:${EMAIL}`} className="card contact-card text-ink">
           <span className="icon-circle bg-panel">
             <EnvelopeSimpleIcon
               size={22}
@@ -84,11 +79,7 @@ export default function Contacts() {
           </span>
         </Button>
 
-        <Button
-          to={INSTAGRAM_URL}
-          variant="bare"
-          className="card contact-card text-ink"
-        >
+        <Button to={INSTAGRAM_URL} className="card contact-card text-ink">
           <span className="icon-circle bg-panel">
             <InstagramLogoIcon
               size={22}
