@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.14](https://github.com/dippas/pets-da-ines/compare/v1.8.13...v1.8.14) (2026-12-30)
+
+### Refactoring
+
+* **pricing:** keep title keys in one place ([#53](https://github.com/dippas/pets-da-ines/issues/53)) ([84b5b7c](https://github.com/dippas/pets-da-ines/commit/84b5b7cdd7ba5dc530cf30507c535d55393d8fa0))
+
 ## [1.8.13](https://github.com/dippas/pets-da-ines/compare/v1.8.12...v1.8.13) (2026-12-30)
 
 ### Refactoring
