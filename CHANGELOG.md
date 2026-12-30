@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.8](https://github.com/dippas/pets-da-ines/compare/v1.8.7...v1.8.8) (2026-12-30)
+
+### Bug Fixes
+
+* **ui:** menu, half-day label and transport prices ([#45](https://github.com/dippas/pets-da-ines/issues/45)) ([8abd4f1](https://github.com/dippas/pets-da-ines/commit/8abd4f1d2e495835762dd34f93865d31b2bbedac))
+
 ## [1.8.7](https://github.com/dippas/pets-da-ines/compare/v1.8.6...v1.8.7) (2026-12-30)
 
 ### Bug Fixes
