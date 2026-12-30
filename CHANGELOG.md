@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.9](https://github.com/dippas/pets-da-ines/compare/v1.8.8...v1.8.9) (2026-12-30)
+
+### Bug Fixes
+
+* **middleware:** return 404 for unknown paths with a dot ([#46](https://github.com/dippas/pets-da-ines/issues/46)) ([9f9f737](https://github.com/dippas/pets-da-ines/commit/9f9f73752858e5ba38c398b5c203449938aed924))
+
 ## [1.8.8](https://github.com/dippas/pets-da-ines/compare/v1.8.7...v1.8.8) (2026-12-30)
 
 ### Bug Fixes
