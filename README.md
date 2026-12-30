@@ -4,7 +4,7 @@ Site (PT/EN) for a solo pet-sitter in Barcarena, Portugal — pet boarding, pet 
 
 ## Pages
 
-PT is the default locale (no prefix), EN is prefixed `/en`, same slugs otherwise:
+PT is the default locale (no prefix), EN is prefixed `/en` with translated slugs:
 
 | Page | PT | EN |
 |---|---|---|
@@ -21,7 +21,7 @@ A static comparison table plus an interactive calculator that estimates cost fro
 
 ## Content
 
-Every string is available in both Portuguese and English. Service photos rotate randomly per browser session, so different visitors see variety while a single visit stays consistent.
+Every string is available in both Portuguese and English. Service photos rotate weekly: each build picks the photos for that week, so every visitor sees the same ones.
 
 ## License
 
