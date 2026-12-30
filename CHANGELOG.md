@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.11](https://github.com/dippas/pets-da-ines/compare/v1.8.10...v1.8.11) (2026-12-30)
+
+### Performance Improvements
+
+* **photos:** serve smaller service photos on small screens ([#48](https://github.com/dippas/pets-da-ines/issues/48)) ([fb09a24](https://github.com/dippas/pets-da-ines/commit/fb09a24a3dea61f49e6ae079c9d09663941451a4))
+
 ## [1.8.10](https://github.com/dippas/pets-da-ines/compare/v1.8.9...v1.8.10) (2026-12-30)
 
 ### Performance Improvements
