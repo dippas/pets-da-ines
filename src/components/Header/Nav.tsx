@@ -47,7 +47,6 @@ export default function Nav() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2 sm:px-8 lg:hidden">
         <Button
           ref={toggleRef}
-          variant="bare"
           onClick={() => setOpenKey(open ? null : key)}
           ariaLabel={t('common.nav.menu')}
           ariaExpanded={open}
@@ -84,7 +83,7 @@ export default function Nav() {
               {link.label}
             </NavLink>
           ))}
-          <Button to={WHATSAPP_HREF} className="mt-4 px-4">
+          <Button variant="solid" to={WHATSAPP_HREF} className="mt-4 px-4">
             {t('common.cta.freeAssessmentShort')}
           </Button>
         </div>
@@ -96,7 +95,11 @@ export default function Nav() {
             {link.label}
           </NavLink>
         ))}
-        <Button to={WHATSAPP_HREF} className="ml-auto px-6 py-3 text-xs">
+        <Button
+          variant="solid"
+          to={WHATSAPP_HREF}
+          className="ml-auto px-6 py-3 text-xs"
+        >
           {t('common.cta.freeAssessmentShort')}
         </Button>
       </div>

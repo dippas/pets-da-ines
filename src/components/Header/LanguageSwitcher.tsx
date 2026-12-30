@@ -25,11 +25,7 @@ function LanguageOption({
   }
 
   return (
-    <Button
-      to={switchPath}
-      variant="bare"
-      className="text-ink-secondary hover:text-ink"
-    >
+    <Button to={switchPath} className="text-ink-secondary hover:text-ink">
       {t(`common.language.${language}`)}
     </Button>
   )

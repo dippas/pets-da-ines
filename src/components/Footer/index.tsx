@@ -64,21 +64,18 @@ export default function Footer() {
           <div className="flex flex-col gap-2 text-sm">
             <Button
               to={WHATSAPP_HREF}
-              variant="bare"
               className="text-off-white-strong hover:text-gold"
             >
               {`WhatsApp ${PHONE_NATIONAL}`}
             </Button>
             <Button
               to={`mailto:${EMAIL}`}
-              variant="bare"
               className="text-off-white-strong hover:text-gold"
             >
               {EMAIL}
             </Button>
             <Button
               to={INSTAGRAM_URL}
-              variant="bare"
               className="text-off-white-strong hover:text-gold"
             >
               {`@${INSTAGRAM_HANDLE}`}
@@ -93,7 +90,6 @@ export default function Footer() {
           </span>
           <Button
             to={COMPLAINTS_BOOK_URL}
-            variant="bare"
             className="text-off-white-secondary underline hover:text-gold"
           >
             {t('common.footer.complaintsBook')}

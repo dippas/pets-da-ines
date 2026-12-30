@@ -99,7 +99,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
           </Label>
           <div className="flex flex-wrap gap-3">
             <Button
-              variant="bare"
               active={service === 'boarding'}
               onClick={() => setService('boarding')}
               className={pillClass(service === 'boarding')}
@@ -107,7 +106,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
               {t('services.petBoarding.title')}
             </Button>
             <Button
-              variant="bare"
               active={service === 'sitting'}
               onClick={() => setService('sitting')}
               className={pillClass(service === 'sitting')}
@@ -115,7 +113,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
               {t('services.petSitting.title')}
             </Button>
             <Button
-              variant="bare"
               active={service === 'walking'}
               onClick={() => setService('walking')}
               className={pillClass(service === 'walking')}
@@ -132,7 +129,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
             </Label>
             <div className="flex flex-wrap gap-2">
               <Button
-                variant="bare"
                 active={season === 'low'}
                 onClick={() => setSeason('low')}
                 className={secondaryPillClass(
@@ -144,7 +140,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
                 {t('pricing.seasonLow')}
               </Button>
               <Button
-                variant="bare"
                 active={season === 'high'}
                 onClick={() => setSeason('high')}
                 className={secondaryPillClass(
@@ -164,7 +159,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
               </Label>
               <div className="flex flex-wrap gap-2">
                 <Button
-                  variant="bare"
                   active={stay === 'full'}
                   onClick={() => setStay('full')}
                   className={secondaryPillClass(
@@ -176,7 +170,6 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
                   {t('pricing.calculator.stayFull')}
                 </Button>
                 <Button
-                  variant="bare"
                   active={stay === 'half'}
                   onClick={() => setStay('half')}
                   className={secondaryPillClass(
@@ -243,6 +236,7 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
 
       <div className="mt-8 flex flex-col gap-3 text-sm text-ink-secondary lg:col-start-2 lg:row-start-2 lg:mt-0 lg:rounded-b-4xl lg:bg-navy lg:px-10 lg:pb-6 lg:text-off-white-strong">
         <Button
+          variant="solid"
           to={WHATSAPP_HREF}
           className="mb-3 w-full bg-navy text-cream hover:bg-indigo-light hover:text-off-white lg:order-last lg:mt-5 lg:mb-0 lg:bg-gold lg:text-ink lg:hover:bg-cream lg:hover:text-ink"
         >

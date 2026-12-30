@@ -9,7 +9,6 @@ export default function InstagramLink() {
   return (
     <Button
       to={INSTAGRAM_URL}
-      variant="bare"
       className="inline-flex size-11 items-center justify-center rounded-full text-ink hover:bg-white/60"
     >
       <InstagramLogoIcon size={22} weight="light" />

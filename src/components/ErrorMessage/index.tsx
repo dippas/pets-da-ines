@@ -27,7 +27,11 @@ export default function ErrorMessage({
       </Label>
       <PageHeading>{heading}</PageHeading>
       <p className="mx-auto mb-8 max-w-measure text-lg prose">{body}</p>
-      {showHomeLink && <Button to={homePath}>{t('error.backHome')}</Button>}
+      {showHomeLink && (
+        <Button variant="solid" to={homePath}>
+          {t('error.backHome')}
+        </Button>
+      )}
     </div>
   )
 }
