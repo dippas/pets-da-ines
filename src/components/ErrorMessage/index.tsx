@@ -1,6 +1,7 @@
 import { useTranslations } from 'use-intl'
 import Button from '../Button'
 import Label from '../Label'
+import PageHeading from '../PageHeading'
 
 interface ErrorMessageProps {
   eyebrow: string
@@ -24,9 +25,7 @@ export default function ErrorMessage({
       <Label tracking="eyebrow" className="mb-4">
         {eyebrow}
       </Label>
-      <h1 className="mb-4 text-4xl font-bold tracking-tight text-ink sm:text-6xl">
-        {heading}
-      </h1>
+      <PageHeading>{heading}</PageHeading>
       <p className="mx-auto mb-8 max-w-measure text-lg prose">{body}</p>
       {showHomeLink && <Button to={homePath}>{t('error.backHome')}</Button>}
     </div>

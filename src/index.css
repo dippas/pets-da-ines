@@ -57,7 +57,7 @@
 }
 
 @utility contact-card {
-  @apply flex flex-col gap-6 p-8 transition-transform duration-200 hover:-translate-y-1;
+  @apply flex flex-col gap-6 p-8 hover:-translate-y-1;
 }
 
 @utility prose {
@@ -157,7 +157,7 @@
 }
 
 @utility btn-base {
-  @apply focus-ring transition-colors duration-200;
+  @apply focus-ring transition duration-200;
 }
 
 @utility btn-solid {

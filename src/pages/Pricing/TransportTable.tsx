@@ -1,4 +1,5 @@
 import { useTranslations } from 'use-intl'
+import Label from '../../components/Label'
 import { TRANSPORT } from '../../data/pricing'
 
 export default function TransportTable() {
@@ -19,11 +20,10 @@ export default function TransportTable() {
         <table className="w-full min-w-md border-collapse text-left">
           <thead>
             <tr className="bg-panel">
-              <th
-                scope="col"
-                className="px-6 py-4 text-xs font-bold tracking-wider text-ink-muted uppercase"
-              >
-                {t('pricing.transportRange')}
+              <th scope="col" className="px-6 py-4">
+                <Label className="block tracking-wider text-ink-muted">
+                  {t('pricing.transportRange')}
+                </Label>
               </th>
               <th
                 scope="col"
