@@ -83,7 +83,9 @@ export default function Footer() {
       </div>
       <div className="border-t border-off-white-subtle">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-6 px-4 py-6 text-xs sm:px-8">
-          <span>{t('common.footer.rights')}</span>
+          <span>
+            {t('common.footer.rights', { year: new Date().getFullYear() })}
+          </span>
           <a
             href={COMPLAINTS_BOOK_URL}
             target="_blank"
