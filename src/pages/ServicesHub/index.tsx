@@ -1,5 +1,5 @@
 import { ArrowRightIcon } from '@phosphor-icons/react/ssr'
-import { type CSSProperties, useState } from 'react'
+import { useState } from 'react'
 import { A11y, Navigation, Virtual } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { useTranslations } from 'use-intl'
@@ -138,19 +138,14 @@ export default function ServicesHub() {
             <Label tracking="eyebrow" className="mb-3 text-gold">
               {t('services.dogWalking.galleryEyebrow')}
             </Label>
-            <h2 className="text-3xl font-bold text-off-white sm:text-5xl">
-              {t('services.dogWalking.galleryHeading')}
-            </h2>
+            <div className="flex flex-wrap items-center gap-3">
+              <h2 className="text-3xl font-bold text-off-white sm:text-5xl">
+                {t('services.dogWalking.galleryHeading')}
+              </h2>
+              <CarouselNav />
+            </div>
           </div>
-          <div
-            className="swiper-nav-light @container relative"
-            style={
-              {
-                '--swiper-navigation-color': 'var(--color-indigo)',
-              } as CSSProperties
-            }
-          >
-            <CarouselNav />
+          <div className="swiper-nav-light @container relative">
             <div className="swiper-gallery relative">
               {!galleryReady && (
                 <div

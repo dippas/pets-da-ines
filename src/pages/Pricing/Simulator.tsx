@@ -238,7 +238,7 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
         <Button
           variant="solid"
           to={WHATSAPP_HREF}
-          className="mb-3 w-full bg-navy text-cream hover:bg-indigo-light hover:text-off-white lg:order-last lg:mt-5 lg:mb-0 lg:bg-gold lg:text-ink lg:hover:bg-cream lg:hover:text-ink"
+          className="mb-3 w-full lg:order-last lg:mt-5 lg:mb-0 lg:bg-gold lg:text-ink lg:hover:bg-cream lg:hover:text-ink"
         >
           {t('pricing.calculator.requestQuote')}
         </Button>

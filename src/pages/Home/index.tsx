@@ -2,6 +2,7 @@ import { StarIcon } from '@phosphor-icons/react/ssr'
 import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
 import Carousel from '../../components/Carousel'
+import CarouselNav from '../../components/Carousel/CarouselNav'
 import Img from '../../components/Img'
 import Label from '../../components/Label'
 import ServiceCard from '../../components/ServiceCard'
@@ -146,14 +147,17 @@ export default function Home() {
             <Label tracking="eyebrow" className="mb-3 text-gold">
               {t('home.testimonials.eyebrow')}
             </Label>
-            <h2 className="text-3xl font-bold text-off-white sm:text-5xl">
-              {t('home.testimonials.heading')}
-            </h2>
-            {locale === 'en' && (
-              <p className="mt-3 text-sm text-off-white-muted">
-                {t('home.testimonials.translatedNotice')}
-              </p>
-            )}
+            <div className="flex flex-wrap items-center gap-3">
+              <h2 className="text-3xl font-bold text-off-white sm:text-5xl">
+                {t('home.testimonials.heading')}
+              </h2>
+              <CarouselNav />
+              {locale === 'en' && (
+                <p className="w-full text-sm text-off-white-secondary">
+                  {t('home.testimonials.translatedNotice')}
+                </p>
+              )}
+            </div>
           </div>
           <Carousel
             ariaLabel={t('home.testimonials.heading')}
