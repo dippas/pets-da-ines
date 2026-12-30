@@ -12,6 +12,11 @@ const CRON_PATH = '/api/cron/rotate-photos'
 
 const SPA_SHELL = '/__spa-fallback.html'
 
+// everything the build or Vercel serves as a file; the shell is listed because
+// the 404 branch below fetches it back through this middleware
+const STATIC_PATH =
+  /^\/(?:(?:assets|services|site|_vercel|\.well-known)\/.+|favicon\.ico|robots\.txt|sitemap\.xml|__spa-fallback\.html)$/
+
 export const config = { runtime: 'nodejs' }
 
 export default async function middleware(request: Request) {
@@ -21,7 +26,7 @@ export default async function middleware(request: Request) {
     // the preset's catch-all rewrite answers unknown paths with the shell at
     // status 200, which Google reads as a soft 404; serve the same shell (the
     // splat route renders NotFound with noindex) under the real status instead
-    if (!pathname.includes('.') && pageForPath(pathname) === null) {
+    if (!STATIC_PATH.test(pathname) && pageForPath(pathname) === null) {
       // the shell sits behind SSO on protected deployment URLs, so the caller's
       // cookie goes with it; manual redirect keeps a login page from a followed
       // challenge chain out of the 404 body
