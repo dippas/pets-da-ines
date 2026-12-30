@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.7](https://github.com/dippas/pets-da-ines/compare/v1.8.6...v1.8.7) (2026-12-30)
+
+### Bug Fixes
+
+* **footer:** use current year ([#44](https://github.com/dippas/pets-da-ines/issues/44)) ([77417ba](https://github.com/dippas/pets-da-ines/commit/77417ba661d34213a81beb2938ebb24bc5248bd1))
+
 ## [1.8.6](https://github.com/dippas/pets-da-ines/compare/v1.8.5...v1.8.6) (2026-12-29)
 
 ### Bug Fixes
