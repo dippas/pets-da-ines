@@ -28,7 +28,7 @@ export default function CookieBanner() {
       declineButtonText={t('common.cookieBanner.decline')}
       ariaAcceptLabel={t('common.cookieBanner.accept')}
       ariaDeclineLabel={t('common.cookieBanner.decline')}
-      containerClasses="fixed inset-x-0 bottom-0 z-50 flex flex-col items-center gap-4 border-t border-ink-subtle bg-white p-4 shadow-2xl sm:flex-row sm:justify-between sm:p-6"
+      containerClasses="fixed inset-x-0 bottom-0 z-50 flex flex-col items-center gap-4 border-t border-ink-subtle bg-white p-4 shadow-2xl md:flex-row md:justify-between md:p-6"
       contentClasses="m-0 flex-1 text-sm prose"
       buttonWrapperClasses="flex shrink-0 gap-3"
       buttonClasses="btn-base btn-solid"

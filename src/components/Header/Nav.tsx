@@ -7,14 +7,6 @@ import { cn } from '../../lib/cn'
 import { pagePath } from '../../routes/paths'
 import Button from '../Button'
 
-const pillClass = ({ isActive }: { isActive: boolean }) =>
-  cn(
-    'focus-ring rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-200',
-    isActive
-      ? 'bg-lavender text-indigo'
-      : 'text-ink hover:bg-lavender hover:text-indigo',
-  )
-
 export default function Nav() {
   const t = useTranslations()
   const locale = useLocale()
@@ -44,7 +36,7 @@ export default function Nav() {
       onKeyDown={closeOnEscape}
       className="sticky top-0 z-20 border-b border-ink-subtle bg-cream"
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2 sm:px-8 lg:hidden">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2 md:px-8 lg:hidden">
         <Button
           ref={toggleRef}
           onClick={() => setOpenKey(open ? null : key)}
@@ -66,7 +58,7 @@ export default function Nav() {
       {open && (
         <div
           id="mobile-menu"
-          className="absolute inset-x-0 top-full flex flex-col border-t border-ink-subtle bg-cream px-4 pb-4 shadow-lg sm:px-8 lg:hidden"
+          className="absolute inset-x-0 top-full flex flex-col border-t border-ink-subtle bg-cream px-4 pb-4 shadow-lg md:px-8 lg:hidden"
         >
           {links.map((link) => (
             <NavLink
@@ -89,9 +81,14 @@ export default function Nav() {
         </div>
       )}
 
-      <div className="mx-auto hidden max-w-6xl flex-wrap items-center gap-2 px-4 py-2 sm:px-8 lg:flex">
+      <div className="mx-auto hidden max-w-6xl flex-wrap items-center gap-2 px-4 py-2 md:px-8 lg:flex">
         {links.map((link) => (
-          <NavLink key={link.to} to={link.to} end className={pillClass}>
+          <NavLink
+            key={link.to}
+            to={link.to}
+            end
+            className="focus-ring rounded-full px-4 py-2 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-panel hover:text-indigo aria-[current=page]:bg-panel aria-[current=page]:text-indigo"
+          >
             {link.label}
           </NavLink>
         ))}

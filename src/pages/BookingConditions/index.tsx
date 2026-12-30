@@ -20,14 +20,14 @@ export default function BookingConditions() {
   const cancelLow = t.raw('booking.cancellation.low') as CancellationBlock
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-8 sm:py-16">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:px-8 md:py-16">
       <PageHeading>{t('booking.heading')}</PageHeading>
       <p className="mb-10 max-w-measure text-lg prose">{t('booking.intro')}</p>
 
       <ol className="flex flex-col">
         {steps.map((step, index) => (
           <li key={step.title} className="border-t border-ink-subtle py-8">
-            <h2 className="mb-2 text-2xl font-bold text-ink">{step.title}</h2>
+            <h2 className="mb-2 text-2xl text-ink">{step.title}</h2>
             {step.body && (
               <p className="max-w-measure text-base prose">{step.body}</p>
             )}

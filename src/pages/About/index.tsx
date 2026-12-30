@@ -7,11 +7,11 @@ export default function About() {
   const t = useTranslations()
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-12 sm:px-8 sm:py-16 lg:py-20">
+    <section className="mx-auto max-w-6xl px-4 py-12 md:px-8 md:py-16 lg:py-20">
       <div className="grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-16">
         <div className="relative">
           <PawBlob
-            className="absolute -top-3 -left-3 size-32 -rotate-45 opacity-50 sm:size-40"
+            className="absolute -top-3 -left-3 size-32 -rotate-45 opacity-50 md:size-40"
             color="var(--color-gold)"
           />
           <Img
@@ -23,7 +23,7 @@ export default function About() {
             height={1029}
             loading="eager"
             fetchPriority="high"
-            className="h-about-photo relative w-full rounded-3xl object-cover shadow-xl sm:rounded-blob"
+            className="h-about-photo relative w-full rounded-3xl object-cover shadow-xl md:rounded-blob"
           />
         </div>
         <div>

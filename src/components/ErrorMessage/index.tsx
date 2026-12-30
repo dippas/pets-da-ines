@@ -21,7 +21,7 @@ export default function ErrorMessage({
   const t = useTranslations()
 
   return (
-    <div className="mx-auto flex flex-1 max-w-6xl flex-col items-center justify-center px-4 py-12 text-center sm:px-8">
+    <div className="mx-auto flex flex-1 max-w-6xl flex-col items-center justify-center px-4 py-12 text-center md:px-8">
       <Label tracking="eyebrow" className="mb-4">
         {eyebrow}
       </Label>

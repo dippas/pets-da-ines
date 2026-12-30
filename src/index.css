@@ -8,11 +8,8 @@
 @import "tailwindcss";
 
 @theme {
-  --breakpoint-sm: 48rem;
-
   --color-navy: oklch(29.8% 0.1205 273.37);
   --color-ink: oklch(26.63% 0.017 275.34);
-  --color-lavender: oklch(95.44% 0.0175 279.06);
   --color-panel: oklch(95.71% 0.0162 278.51);
   --color-indigo: oklch(47.42% 0.199 272.12);
   --color-gold: oklch(85.92% 0.0777 86.63);
@@ -21,6 +18,27 @@
   --color-off-white: oklch(97.7% 0.0114 84.58);
   --color-charcoal: oklch(20.19% 0.0121 277.81);
   --color-blob: oklch(79.81% 0.0816 276.66);
+
+  --color-ink-secondary: --alpha(var(--color-ink) / 70%);
+  --color-ink-muted: --alpha(var(--color-ink) / 65%);
+  --color-ink-strong: --alpha(var(--color-ink) / 20%);
+  --color-ink-subtle: --alpha(var(--color-ink) / 10%);
+  --color-ink-faint: --alpha(var(--color-ink) / 30%);
+  --color-off-white-strong: --alpha(var(--color-off-white) / 80%);
+  --color-off-white-secondary: --alpha(var(--color-off-white) / 70%);
+  --color-off-white-muted: --alpha(var(--color-off-white) / 50%);
+  --color-off-white-subtle: --alpha(var(--color-off-white) / 16%);
+  --color-off-white-skeleton: --alpha(var(--color-off-white) / 10%);
+  --color-off-white-faint: --alpha(var(--color-off-white) / 7%);
+  --color-white-strong: --alpha(var(--color-white) / 85%);
+  --color-white-muted: --alpha(var(--color-white) / 60%);
+  --color-navy-secondary: --alpha(var(--color-navy) / 65%);
+  --color-navy-strong: --alpha(var(--color-navy) / 16%);
+  --color-navy-subtle: --alpha(var(--color-navy) / 10%);
+  --color-indigo-ring: --alpha(var(--color-indigo) / 35%);
+  --color-gold-ring: --alpha(var(--color-gold) / 35%);
+  --color-gold-strong: --alpha(var(--color-gold) / 22%);
+  --color-gold-subtle: --alpha(var(--color-gold) / 16%);
 
   --font-sans: "Karla", system-ui, "Segoe UI", Roboto, sans-serif;
   --font-heading: "Baloo 2", system-ui, "Segoe UI", Roboto, sans-serif;
@@ -67,74 +85,6 @@
   @apply leading-relaxed text-off-white-secondary;
 }
 
-@utility text-ink-secondary {
-  @apply text-ink/70;
-}
-
-@utility text-ink-muted {
-  @apply text-ink/65;
-}
-
-@utility border-ink-strong {
-  @apply border-ink/20;
-}
-
-@utility border-ink-subtle {
-  @apply border-ink/10;
-}
-
-@utility text-off-white-strong {
-  @apply text-off-white/80;
-}
-
-@utility text-off-white-secondary {
-  @apply text-off-white/70;
-}
-
-@utility border-off-white-subtle {
-  @apply border-off-white/16;
-}
-
-@utility text-ink-faint {
-  @apply text-ink/30;
-}
-
-@utility text-off-white-muted {
-  @apply text-off-white/50;
-}
-
-@utility bg-off-white-faint {
-  @apply bg-off-white/7;
-}
-
-@utility text-navy-secondary {
-  @apply text-navy/65;
-}
-
-@utility border-navy-strong {
-  @apply border-navy/16;
-}
-
-@utility border-navy-subtle {
-  @apply border-navy/10;
-}
-
-@utility bg-gold-strong {
-  @apply bg-gold/22;
-}
-
-@utility bg-gold-subtle {
-  @apply bg-gold/16;
-}
-
-@utility border-indigo-ring {
-  @apply border-indigo/35;
-}
-
-@utility border-gold-ring {
-  @apply border-gold/35;
-}
-
 @utility label-eyebrow {
   @apply block text-xs font-bold tracking-eyebrow text-gold-dark uppercase;
 }
@@ -167,20 +117,28 @@
   @apply block h-0.5 w-5 rounded bg-ink transition-all duration-200;
 }
 
+@utility choice-pill {
+  @apply rounded-full border-2 border-ink-strong px-6 py-3 text-sm font-semibold text-ink hover:border-indigo aria-pressed:border-transparent aria-pressed:bg-indigo aria-pressed:text-off-white;
+}
+
+@utility choice-pill-sm {
+  @apply rounded-full border border-ink-strong px-4 py-2 text-xs font-semibold text-ink-secondary hover:border-indigo aria-pressed:border-transparent;
+}
+
 @utility badge-pill {
   @apply rounded-full border border-navy-strong bg-white px-4 py-2 text-sm font-semibold text-indigo;
 }
 
 @utility section-heading {
-  @apply mb-6 text-3xl font-bold text-ink sm:text-4xl;
+  @apply mb-6 text-3xl text-ink md:text-4xl;
 }
 
 @utility service-section {
-  @apply mx-auto grid max-w-6xl items-center gap-10 px-4 py-10 sm:grid-cols-2 sm:px-8 sm:py-16 lg:gap-16;
+  @apply mx-auto grid max-w-6xl items-center gap-10 px-4 py-10 md:grid-cols-2 md:px-8 md:py-16 lg:gap-16;
 }
 
 @utility service-photo {
-  @apply mx-auto aspect-square w-full max-w-service-photo rounded-3xl object-cover sm:max-w-none lg:aspect-auto lg:h-service-detail;
+  @apply mx-auto aspect-square w-full max-w-service-photo rounded-3xl object-cover md:max-w-none lg:aspect-auto lg:h-service-detail;
 }
 
 @utility btn-outline {
@@ -241,7 +199,7 @@
 }
 
 .carousel-heading-nav {
-  @apply order-last ml-auto flex gap-3 sm:order-none;
+  @apply order-last ml-auto flex gap-3 md:order-none;
 
   .swiper-button-prev,
   .swiper-button-next {
@@ -249,10 +207,12 @@
   }
 }
 
+/* reserves the height of two 3:4 photos plus the gap between them: 2.15 columns
+   on phones, 4 from md, the same slidesPerView values as the gallery Swiper */
 .swiper-gallery {
   @apply h-[calc(124.03cqw-0.32rem)] overflow-hidden;
 
-  @variant sm {
+  @variant md {
     & {
       @apply h-[calc(66.67cqw-0.75rem)];
     }

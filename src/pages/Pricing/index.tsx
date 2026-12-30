@@ -12,7 +12,7 @@ export default function Pricing() {
   const calculator = usePricingCalculator()
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 tabular-nums sm:px-8 sm:py-16">
+    <div className="mx-auto max-w-6xl px-4 py-12 tabular-nums md:px-8 md:py-16">
       <PageHeading>{t('pricing.heading')}</PageHeading>
       <p className="mb-10 max-w-measure text-lg prose">{t('pricing.intro')}</p>
 

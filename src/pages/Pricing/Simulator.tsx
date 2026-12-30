@@ -4,33 +4,8 @@ import Label from '../../components/Label'
 import { WHATSAPP_HREF } from '../../data/contact'
 import { eur } from '../../data/pricing'
 import type { SupportedLanguage } from '../../i18n'
-import { cn } from '../../lib/cn'
 import { pagePath } from '../../routes/paths'
 import type { PricingCalculator } from './usePricingCalculator'
-
-const pillClass = (
-  active: boolean,
-  activeBg = 'bg-indigo',
-  activeFg = 'text-off-white',
-) =>
-  cn(
-    'rounded-full border-2 px-6 py-3 text-sm font-semibold transition-colors duration-200',
-    active
-      ? `${activeBg} ${activeFg} border-transparent`
-      : 'border-ink-strong text-ink hover:border-indigo',
-  )
-
-const secondaryPillClass = (
-  active: boolean,
-  activeBg = 'bg-indigo',
-  activeFg = 'text-off-white',
-) =>
-  cn(
-    'rounded-full border px-4 py-2 text-xs font-semibold transition-colors duration-200',
-    active
-      ? `${activeBg} ${activeFg} border-transparent`
-      : 'border-ink-strong text-ink-secondary hover:border-indigo',
-  )
 
 interface SimulatorProps {
   calculator: PricingCalculator
@@ -61,10 +36,10 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
   } = calculator
 
   return (
-    <div className="mb-16 rounded-4xl border border-ink-subtle bg-white p-6 sm:p-10 lg:grid lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-x-8 lg:gap-y-0 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0">
+    <div className="mb-16 rounded-4xl border border-ink-subtle bg-white p-6 md:p-10 lg:grid lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-x-8 lg:gap-y-0 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0">
       <div
         aria-live="polite"
-        className="mb-8 flex flex-col gap-2 rounded-lg bg-navy px-6 py-4 text-cream sm:rounded-none lg:col-start-2 lg:mb-0 lg:block lg:gap-0 lg:rounded-t-4xl lg:p-10 lg:pb-6"
+        className="mb-8 flex flex-col gap-2 rounded-lg bg-navy px-6 py-4 text-cream md:rounded-none lg:col-start-2 lg:mb-0 lg:block lg:gap-0 lg:rounded-t-4xl lg:p-10 lg:pb-6"
       >
         <div>
           <div className="flex items-baseline justify-between gap-4 lg:block">
@@ -101,21 +76,21 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
             <Button
               active={service === 'boarding'}
               onClick={() => setService('boarding')}
-              className={pillClass(service === 'boarding')}
+              className="choice-pill"
             >
               {t('services.petBoarding.title')}
             </Button>
             <Button
               active={service === 'sitting'}
               onClick={() => setService('sitting')}
-              className={pillClass(service === 'sitting')}
+              className="choice-pill"
             >
               {t('services.petSitting.title')}
             </Button>
             <Button
               active={service === 'walking'}
               onClick={() => setService('walking')}
-              className={pillClass(service === 'walking')}
+              className="choice-pill"
             >
               {t('services.dogWalking.title')}
             </Button>
@@ -131,22 +106,14 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
               <Button
                 active={season === 'low'}
                 onClick={() => setSeason('low')}
-                className={secondaryPillClass(
-                  season === 'low',
-                  'bg-gold-dark',
-                  'text-off-white',
-                )}
+                className="choice-pill-sm aria-pressed:bg-gold-dark aria-pressed:text-off-white"
               >
                 {t('pricing.seasonLow')}
               </Button>
               <Button
                 active={season === 'high'}
                 onClick={() => setSeason('high')}
-                className={secondaryPillClass(
-                  season === 'high',
-                  'bg-gold-dark',
-                  'text-off-white',
-                )}
+                className="choice-pill-sm aria-pressed:bg-gold-dark aria-pressed:text-off-white"
               >
                 {t('pricing.seasonHigh')}
               </Button>
@@ -161,22 +128,14 @@ export default function Simulator({ calculator, locale }: SimulatorProps) {
                 <Button
                   active={stay === 'full'}
                   onClick={() => setStay('full')}
-                  className={secondaryPillClass(
-                    stay === 'full',
-                    'bg-navy',
-                    'text-cream',
-                  )}
+                  className="choice-pill-sm aria-pressed:bg-navy aria-pressed:text-cream"
                 >
                   {t('pricing.calculator.stayFull')}
                 </Button>
                 <Button
                   active={stay === 'half'}
                   onClick={() => setStay('half')}
-                  className={secondaryPillClass(
-                    stay === 'half',
-                    'bg-navy',
-                    'text-cream',
-                  )}
+                  className="choice-pill-sm aria-pressed:bg-navy aria-pressed:text-cream"
                 >
                   {t('pricing.calculator.stayHalf')}
                 </Button>
