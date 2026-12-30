@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.16](https://github.com/dippas/pets-da-ines/compare/v1.8.15...v1.8.16) (2026-12-30)
+
+### Refactoring
+
+* **button:** make bare the default variant ([#54](https://github.com/dippas/pets-da-ines/issues/54)) ([efde189](https://github.com/dippas/pets-da-ines/commit/efde1896aa9ce8a7990118cd970f6edf1ab2f9a5))
+
 ## [1.8.15](https://github.com/dippas/pets-da-ines/compare/v1.8.14...v1.8.15) (2026-12-30)
 
 ### Refactoring
