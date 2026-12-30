@@ -9,10 +9,17 @@ import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
 import Label from '../../components/Label'
 import { COOKIE_NAME, useCookieConsent } from '../../contexts/CookieConsent'
+import {
+  CITY,
+  EMAIL,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
+  PHONE,
+  POSTAL_CODE,
+  STREET,
+  WHATSAPP_HREF,
+} from '../../data/contact'
 
-const WHATSAPP_HREF = 'https://wa.me/351927350019'
-const EMAIL = 'ospetsdaines@gmail.com'
-const INSTAGRAM_URL = 'https://www.instagram.com/_pets.da.ines_/'
 const MAPS_URL = 'https://maps.app.goo.gl/YzGZmehdjhm61MWg7'
 const MAPS_EMBED_SRC =
   'https://maps-api-ssl.google.com/maps?hl=pt-PT&ll=38.736264,-9.267537&output=embed&q=38.736266,-9.267587&z=15'
@@ -52,7 +59,7 @@ export default function Contacts() {
               {t('contact.whatsappLabel')}
             </Label>
             <span className="block font-heading text-2xl font-semibold sm:text-3xl">
-              +351 927 350 019
+              {PHONE}
             </span>
           </span>
         </a>
@@ -93,7 +100,7 @@ export default function Contacts() {
               {t('contact.instagramLabel')}
             </Label>
             <span className="block font-heading text-xl font-medium sm:text-2xl">
-              @_pets.da.ines_
+              {`@${INSTAGRAM_HANDLE}`}
             </span>
           </span>
         </a>
@@ -103,9 +110,9 @@ export default function Contacts() {
         <div className="card flex flex-col gap-4 p-8">
           <Label className="text-ink-muted">{t('contact.whereLabel')}</Label>
           <span className="font-heading text-2xl leading-snug font-medium sm:text-3xl">
-            Rua Teófilo Braga, nº 6
+            {STREET}
             <br />
-            2730-181 Barcarena
+            {`${POSTAL_CODE} ${CITY}`}
           </span>
           <span className="text-sm prose">{t('contact.hoursNote')}</span>
           <div className="mt-auto">

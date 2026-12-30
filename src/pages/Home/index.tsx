@@ -6,12 +6,12 @@ import Img from '../../components/Img'
 import Label from '../../components/Label'
 import ServiceCard from '../../components/ServiceCard'
 import TestimonialQuote from '../../components/TestimonialQuote'
+import { WHATSAPP_HREF } from '../../data/contact'
 import { services } from '../../data/services'
 import { useLocale } from '../../hooks/useLocale'
 import PawBlob from '../../icons/PawBlob'
 import { pagePath } from '../../routes/paths'
 
-const WHATSAPP_HREF = 'https://wa.me/351927350019'
 const STAR_RANKS = [1, 2, 3, 4, 5]
 
 interface Quote {

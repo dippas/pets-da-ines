@@ -1,0 +1,10 @@
+export const PHONE_NATIONAL = '927 350 019'
+export const PHONE = `+351 ${PHONE_NATIONAL}`
+export const PHONE_E164 = PHONE.replaceAll(' ', '')
+export const WHATSAPP_HREF = `https://wa.me/${PHONE_E164.slice(1)}`
+export const EMAIL = 'ospetsdaines@gmail.com'
+export const INSTAGRAM_HANDLE = '_pets.da.ines_'
+export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`
+export const STREET = 'Rua Teófilo Braga, nº 6'
+export const POSTAL_CODE = '2730-181'
+export const CITY = 'Barcarena'
