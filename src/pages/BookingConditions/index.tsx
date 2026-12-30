@@ -1,5 +1,6 @@
 import { useTranslations } from 'use-intl'
 import Label from '../../components/Label'
+import PageHeading from '../../components/PageHeading'
 
 interface Step {
   title: string
@@ -20,9 +21,7 @@ export default function BookingConditions() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-8 sm:py-16">
-      <h1 className="mb-4 text-4xl font-bold tracking-tight text-ink sm:text-6xl">
-        {t('booking.heading')}
-      </h1>
+      <PageHeading>{t('booking.heading')}</PageHeading>
       <p className="mb-10 max-w-measure text-lg prose">{t('booking.intro')}</p>
 
       <ol className="flex flex-col">

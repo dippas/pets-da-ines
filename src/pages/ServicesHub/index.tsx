@@ -4,8 +4,10 @@ import { A11y, Navigation, Virtual } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
+import CarouselNav from '../../components/Carousel/CarouselNav'
 import Img from '../../components/Img'
 import Label from '../../components/Label'
+import PageHeading from '../../components/PageHeading'
 import { useLocale } from '../../hooks/useLocale'
 import PawBlob from '../../icons/PawBlob'
 import { cn } from '../../lib/cn'
@@ -46,9 +48,7 @@ export default function ServicesHub() {
   return (
     <>
       <div className="mx-auto max-w-6xl px-4 pt-12 pb-2 sm:px-8 sm:pt-16">
-        <h1 className="mb-4 text-4xl font-bold tracking-tight text-ink sm:text-6xl">
-          {t('services.hub.heading')}
-        </h1>
+        <PageHeading>{t('services.hub.heading')}</PageHeading>
         <p className="max-w-measure text-lg prose">{t('services.hub.intro')}</p>
       </div>
 
@@ -150,18 +150,7 @@ export default function ServicesHub() {
               } as CSSProperties
             }
           >
-            <div className="carousel-heading-nav">
-              <button
-                type="button"
-                className="carousel-nav-prev swiper-button-prev"
-                aria-label={t('common.carousel.previous')}
-              />
-              <button
-                type="button"
-                className="carousel-nav-next swiper-button-next"
-                aria-label={t('common.carousel.next')}
-              />
-            </div>
+            <CarouselNav />
             <div className="swiper-gallery relative">
               {!galleryReady && (
                 <div

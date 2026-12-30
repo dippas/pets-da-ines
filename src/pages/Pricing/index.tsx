@@ -1,4 +1,5 @@
 import { useTranslations } from 'use-intl'
+import PageHeading from '../../components/PageHeading'
 import { useLocale } from '../../hooks/useLocale'
 import PricingTable from './PricingTable'
 import Simulator from './Simulator'
@@ -12,9 +13,7 @@ export default function Pricing() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 tabular-nums sm:px-8 sm:py-16">
-      <h1 className="mb-4 text-4xl font-bold tracking-tight text-ink sm:text-6xl">
-        {t('pricing.heading')}
-      </h1>
+      <PageHeading>{t('pricing.heading')}</PageHeading>
       <p className="mb-10 max-w-measure text-lg prose">{t('pricing.intro')}</p>
 
       <h2 className="section-heading">{t('pricing.calculator.heading')}</h2>

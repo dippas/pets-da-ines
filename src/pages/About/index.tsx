@@ -1,5 +1,6 @@
 import { useTranslations } from 'use-intl'
 import Img from '../../components/Img'
+import PageHeading from '../../components/PageHeading'
 import PawBlob from '../../icons/PawBlob'
 
 export default function About() {
@@ -26,9 +27,7 @@ export default function About() {
           />
         </div>
         <div>
-          <h1 className="mb-8 text-4xl font-bold tracking-tight text-ink sm:text-6xl">
-            {t('about.heading')}
-          </h1>
+          <PageHeading className="mb-8">{t('about.heading')}</PageHeading>
           <p className="mb-6 text-xl prose">{t('about.body1')}</p>
           <p className="mb-6 text-lg prose">{t('about.body2')}</p>
           <p className="mb-6 text-lg prose">{t('about.body3')}</p>

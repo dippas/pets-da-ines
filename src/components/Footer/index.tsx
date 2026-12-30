@@ -9,6 +9,7 @@ import {
   STREET,
   WHATSAPP_HREF,
 } from '../../data/contact'
+import Button from '../Button'
 import Img from '../Img'
 import Label from '../Label'
 
@@ -61,28 +62,27 @@ export default function Footer() {
             {t('common.footer.contactTitle')}
           </Label>
           <div className="flex flex-col gap-2 text-sm">
-            <a
-              href={WHATSAPP_HREF}
-              target="_blank"
-              rel="noreferrer"
+            <Button
+              to={WHATSAPP_HREF}
+              variant="bare"
               className="text-off-white-strong hover:text-gold"
             >
               {`WhatsApp ${PHONE_NATIONAL}`}
-            </a>
-            <a
-              href={`mailto:${EMAIL}`}
+            </Button>
+            <Button
+              to={`mailto:${EMAIL}`}
+              variant="bare"
               className="text-off-white-strong hover:text-gold"
             >
               {EMAIL}
-            </a>
-            <a
-              href={INSTAGRAM_URL}
-              target="_blank"
-              rel="noreferrer"
+            </Button>
+            <Button
+              to={INSTAGRAM_URL}
+              variant="bare"
               className="text-off-white-strong hover:text-gold"
             >
               {`@${INSTAGRAM_HANDLE}`}
-            </a>
+            </Button>
           </div>
         </div>
       </div>
@@ -91,14 +91,13 @@ export default function Footer() {
           <span>
             {t('common.footer.rights', { year: new Date().getFullYear() })}
           </span>
-          <a
-            href={COMPLAINTS_BOOK_URL}
-            target="_blank"
-            rel="noreferrer"
+          <Button
+            to={COMPLAINTS_BOOK_URL}
+            variant="bare"
             className="text-off-white-secondary underline hover:text-gold"
           >
             {t('common.footer.complaintsBook')}
-          </a>
+          </Button>
         </div>
       </div>
     </footer>

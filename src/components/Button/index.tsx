@@ -70,7 +70,7 @@ export default function Button({
   return (
     <a
       href={href}
-      target="_blank"
+      target={href.startsWith('http') ? '_blank' : undefined}
       rel="noreferrer"
       aria-label={ariaLabel}
       className={className}

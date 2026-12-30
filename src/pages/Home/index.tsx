@@ -162,9 +162,7 @@ export default function Home() {
               >
                 <TestimonialQuote quote={item.quote} />
                 <footer className="flex items-center justify-between gap-4">
-                  <span className="text-sm font-bold tracking-wide text-gold uppercase">
-                    {item.author}
-                  </span>
+                  <Label className="text-sm text-gold">{item.author}</Label>
                   <div className="flex shrink-0 items-center gap-2">
                     <span className="flex gap-0.5" aria-hidden="true">
                       {STAR_RANKS.filter((star) => star <= item.rating).map(

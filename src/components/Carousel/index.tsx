@@ -2,6 +2,7 @@ import type { CSSProperties, ReactElement } from 'react'
 import { A11y, Navigation } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { useTranslations } from 'use-intl'
+import CarouselNav from './CarouselNav'
 import 'swiper/css'
 import 'swiper/css/navigation'
 
@@ -21,18 +22,7 @@ export default function Carousel({ items, ariaLabel }: CarouselProps) {
         { '--swiper-navigation-color': 'var(--color-indigo)' } as CSSProperties
       }
     >
-      <div className="carousel-heading-nav">
-        <button
-          type="button"
-          className="carousel-nav-prev swiper-button-prev"
-          aria-label={t('common.carousel.previous')}
-        />
-        <button
-          type="button"
-          className="carousel-nav-next swiper-button-next"
-          aria-label={t('common.carousel.next')}
-        />
-      </div>
+      <CarouselNav />
       <Swiper
         modules={[Navigation, A11y]}
         navigation={{

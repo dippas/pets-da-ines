@@ -1,7 +1,7 @@
-import { Link } from 'react-router'
 import { useTranslations } from 'use-intl'
 import { useLanguageSwitchPath, useLocale } from '../../hooks/useLocale'
 import { type SupportedLanguage, supportedLanguages } from '../../i18n'
+import Button from '../Button'
 
 function LanguageOption({
   language,
@@ -25,12 +25,13 @@ function LanguageOption({
   }
 
   return (
-    <Link
+    <Button
       to={switchPath}
-      className="text-ink-secondary transition-colors duration-200 hover:text-ink"
+      variant="bare"
+      className="text-ink-secondary hover:text-ink"
     >
       {t(`common.language.${language}`)}
-    </Link>
+    </Button>
   )
 }
 

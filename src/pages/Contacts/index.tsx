@@ -8,6 +8,7 @@ import { Cookies } from 'react-cookie-consent'
 import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
 import Label from '../../components/Label'
+import PageHeading from '../../components/PageHeading'
 import { COOKIE_NAME, useCookieConsent } from '../../contexts/CookieConsent'
 import {
   CITY,
@@ -35,15 +36,12 @@ export default function Contacts() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-8 sm:py-16">
-      <h1 className="mb-12 text-4xl font-bold tracking-tight text-ink sm:text-6xl">
-        {t('contact.heading')}
-      </h1>
+      <PageHeading className="mb-12">{t('contact.heading')}</PageHeading>
 
       <div className="mb-4 grid gap-4 sm:grid-cols-3">
-        <a
-          href={WHATSAPP_HREF}
-          target="_blank"
-          rel="noreferrer"
+        <Button
+          to={WHATSAPP_HREF}
+          variant="bare"
           className="contact-card relative overflow-hidden rounded-3xl bg-navy text-cream"
         >
           <span className="pointer-events-none absolute -top-11 -right-11 size-36 rounded-full border border-gold-ring" />
@@ -62,9 +60,13 @@ export default function Contacts() {
               {PHONE}
             </span>
           </span>
-        </a>
+        </Button>
 
-        <a href={`mailto:${EMAIL}`} className="card contact-card text-ink">
+        <Button
+          to={`mailto:${EMAIL}`}
+          variant="bare"
+          className="card contact-card text-ink"
+        >
           <span className="icon-circle bg-panel">
             <EnvelopeSimpleIcon
               size={22}
@@ -80,12 +82,11 @@ export default function Contacts() {
               {EMAIL}
             </span>
           </span>
-        </a>
+        </Button>
 
-        <a
-          href={INSTAGRAM_URL}
-          target="_blank"
-          rel="noreferrer"
+        <Button
+          to={INSTAGRAM_URL}
+          variant="bare"
           className="card contact-card text-ink"
         >
           <span className="icon-circle bg-panel">
@@ -103,7 +104,7 @@ export default function Contacts() {
               {`@${INSTAGRAM_HANDLE}`}
             </span>
           </span>
-        </a>
+        </Button>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
