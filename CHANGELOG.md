@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.10](https://github.com/dippas/pets-da-ines/compare/v1.8.9...v1.8.10) (2026-12-30)
+
+### Performance Improvements
+
+* **build:** load carousel code only where it is used ([#47](https://github.com/dippas/pets-da-ines/issues/47)) ([3af3bf9](https://github.com/dippas/pets-da-ines/commit/3af3bf96764188556d68d16d3c142012cbae9a18))
+
 ## [1.8.9](https://github.com/dippas/pets-da-ines/compare/v1.8.8...v1.8.9) (2026-12-30)
 
 ### Bug Fixes
