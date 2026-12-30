@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.1](https://github.com/dippas/pets-da-ines/compare/v1.9.0...v1.9.1) (2026-12-30)
+
+### Bug Fixes
+
+* **styles:** correct hover contrast, carousel arrows and review scrolling ([#56](https://github.com/dippas/pets-da-ines/issues/56)) ([838c460](https://github.com/dippas/pets-da-ines/commit/838c460324d76d37ef943fa4959b907be03e9971))
+
 ## [1.9.0](https://github.com/dippas/pets-da-ines/compare/v1.8.16...v1.9.0) (2026-12-30)
 
 ### Features
