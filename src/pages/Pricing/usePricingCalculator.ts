@@ -6,6 +6,12 @@ import {
   TABLES,
 } from '../../data/pricing'
 
+const UNIT_TITLE_KEYS = {
+  boarding: 'perNight',
+  sitting: 'perVisit',
+  walking: 'perWalk',
+} as const satisfies Record<Service, string>
+
 export function usePricingCalculator() {
   const [service, setService] = useState<Service>('boarding')
   const [season, setSeason] = useState<Season>('low')
@@ -25,13 +31,8 @@ export function usePricingCalculator() {
   const unitPrice = band.row[dogs - 1]
   const weekTotal = unitPrice * clampedTimes
 
-  const unitTitleKey = isBoarding
-    ? stay === 'half'
-      ? 'perHalfDay'
-      : 'perNight'
-    : service === 'sitting'
-      ? 'perVisit'
-      : 'perWalk'
+  const unitTitleKey =
+    isBoarding && stay === 'half' ? 'perHalfDay' : UNIT_TITLE_KEYS[service]
   const unitLabelKey = isBoarding ? 'nightsPerWeek' : 'timesPerWeek'
 
   return {

@@ -1,10 +1,16 @@
 import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
-import { eur, type PriceBand } from '../../data/pricing'
+import { eur, type PriceBand, type Service } from '../../data/pricing'
 import type { SupportedLanguage } from '../../i18n'
 import { cn } from '../../lib/cn'
 import { pagePath } from '../../routes/paths'
 import type { PricingCalculator } from './usePricingCalculator'
+
+const TABLE_TITLE_KEYS = {
+  boarding: 'pricing.boardingFull',
+  sitting: 'pricing.sittingTitle',
+  walking: 'pricing.walkingTitle',
+} as const satisfies Record<Service, string>
 
 interface PricingTableProps {
   calculator: PricingCalculator
@@ -18,9 +24,11 @@ export default function PricingTable({
   const t = useTranslations()
   const { service, stay, season, isBoarding, bands, band, dogs } = calculator
 
-  const tableTitle = isBoarding
-    ? t(stay === 'half' ? 'pricing.boardingHalf' : 'pricing.boardingFull')
-    : t(service === 'sitting' ? 'pricing.sittingTitle' : 'pricing.walkingTitle')
+  const tableTitle = t(
+    isBoarding && stay === 'half'
+      ? 'pricing.boardingHalf'
+      : TABLE_TITLE_KEYS[service],
+  )
 
   const dogsColumns = t.raw('pricing.dogsCol') as string[]
 
