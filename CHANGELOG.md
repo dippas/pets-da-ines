@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.0](https://github.com/dippas/pets-da-ines/compare/v1.8.16...v1.9.0) (2026-12-30)
+
+### Features
+
+* **testimonials:** add three new Google reviews ([#55](https://github.com/dippas/pets-da-ines/issues/55)) ([e3d9b0d](https://github.com/dippas/pets-da-ines/commit/e3d9b0d76b9669fd8e4c3cf6ce16c99f9b594b6d))
+
 ## [1.8.16](https://github.com/dippas/pets-da-ines/compare/v1.8.15...v1.8.16) (2026-12-30)
 
 ### Refactoring
