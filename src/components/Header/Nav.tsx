@@ -1,12 +1,11 @@
 import { type KeyboardEvent, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router'
 import { useTranslations } from 'use-intl'
+import { WHATSAPP_HREF } from '../../data/contact'
 import { useLocale } from '../../hooks/useLocale'
 import { cn } from '../../lib/cn'
 import { pagePath } from '../../routes/paths'
 import Button from '../Button'
-
-const WHATSAPP_HREF = 'https://wa.me/351927350019'
 
 const pillClass = ({ isActive }: { isActive: boolean }) =>
   cn(

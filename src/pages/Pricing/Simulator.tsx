@@ -1,13 +1,12 @@
 import { useTranslations } from 'use-intl'
 import Button from '../../components/Button'
 import Label from '../../components/Label'
+import { WHATSAPP_HREF } from '../../data/contact'
 import { eur } from '../../data/pricing'
 import type { SupportedLanguage } from '../../i18n'
 import { cn } from '../../lib/cn'
 import { pagePath } from '../../routes/paths'
 import type { PricingCalculator } from './usePricingCalculator'
-
-const WHATSAPP_HREF = 'https://wa.me/351927350019'
 
 const pillClass = (
   active: boolean,

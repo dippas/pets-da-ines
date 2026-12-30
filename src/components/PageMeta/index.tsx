@@ -1,4 +1,12 @@
 import { useTranslations } from 'use-intl'
+import {
+  CITY,
+  EMAIL,
+  INSTAGRAM_URL,
+  PHONE_E164,
+  POSTAL_CODE,
+  STREET,
+} from '../../data/contact'
 import { priceRange } from '../../data/pricing'
 import { services } from '../../data/services'
 import { useLocale } from '../../hooks/useLocale'
@@ -34,14 +42,14 @@ const LOCAL_BUSINESS_LD = {
   name: SITE_NAME,
   url: DOMAIN,
   image: `${DOMAIN}/site/banner.png`,
-  telephone: '+351927350019',
-  email: 'ospetsdaines@gmail.com',
+  telephone: PHONE_E164,
+  email: EMAIL,
   priceRange: '€€',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Rua Teófilo Braga, nº 6',
-    postalCode: '2730-181',
-    addressLocality: 'Barcarena',
+    streetAddress: STREET,
+    postalCode: POSTAL_CODE,
+    addressLocality: CITY,
     addressCountry: 'PT',
   },
   geo: {
@@ -64,7 +72,7 @@ const LOCAL_BUSINESS_LD = {
     opens: '08:00',
     closes: '20:00',
   },
-  sameAs: ['https://www.instagram.com/_pets.da.ines_/'],
+  sameAs: [INSTAGRAM_URL],
 }
 
 function buildServiceLds(t: Translate, locale: SupportedLanguage) {

@@ -1,7 +1,6 @@
 import { InstagramLogoIcon } from '@phosphor-icons/react/ssr'
 import { useTranslations } from 'use-intl'
-
-const INSTAGRAM_URL = 'https://www.instagram.com/_pets.da.ines_/'
+import { INSTAGRAM_URL } from '../../data/contact'
 
 export default function InstagramLink() {
   const t = useTranslations()

@@ -1,12 +1,17 @@
 import { useTranslations } from 'use-intl'
+import {
+  CITY,
+  EMAIL,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
+  PHONE_NATIONAL,
+  POSTAL_CODE,
+  STREET,
+  WHATSAPP_HREF,
+} from '../../data/contact'
 import Img from '../Img'
 import Label from '../Label'
 
-const ADDRESS_LINE1 = 'Rua Teófilo Braga, nº 6'
-const ADDRESS_LINE2 = '2730-181 Barcarena'
-const WHATSAPP_HREF = 'https://wa.me/351927350019'
-const EMAIL = 'ospetsdaines@gmail.com'
-const INSTAGRAM_URL = 'https://www.instagram.com/_pets.da.ines_/'
 const COMPLAINTS_BOOK_URL = 'https://www.livroreclamacoes.pt/Inicio/'
 
 export default function Footer() {
@@ -40,9 +45,9 @@ export default function Footer() {
             {t('common.footer.addressTitle')}
           </Label>
           <p className="text-sm prose-invert">
-            {ADDRESS_LINE1}
+            {STREET}
             <br />
-            {ADDRESS_LINE2}
+            {`${POSTAL_CODE} ${CITY}`}
           </p>
         </div>
         <div>
@@ -62,7 +67,7 @@ export default function Footer() {
               rel="noreferrer"
               className="text-off-white-strong hover:text-gold"
             >
-              WhatsApp 927 350 019
+              {`WhatsApp ${PHONE_NATIONAL}`}
             </a>
             <a
               href={`mailto:${EMAIL}`}
@@ -76,7 +81,7 @@ export default function Footer() {
               rel="noreferrer"
               className="text-off-white-strong hover:text-gold"
             >
-              @_pets.da.ines_
+              {`@${INSTAGRAM_HANDLE}`}
             </a>
           </div>
         </div>
