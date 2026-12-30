@@ -13,11 +13,16 @@ import {
   galleryOrder,
   servicePhoto,
   servicePhotoPool,
+  servicePhotoSrcSet,
 } from '../../lib/servicePhotoPool'
 import { pagePath } from '../../routes/paths'
 import 'swiper/css'
 import 'swiper/css/navigation'
 
+const SERVICE_PHOTO_SIZES =
+  '(min-width: 72rem) 32rem, (min-width: 48rem) 46vw, 80vw'
+const GALLERY_PHOTO_SIZES =
+  '(min-width: 72rem) 17rem, (min-width: 48rem) 23vw, 44vw'
 const GALLERY_SKELETON_COLUMNS = [0, 1, 2, 3]
 
 export default function ServicesHub() {
@@ -63,6 +68,8 @@ export default function ServicesHub() {
         </div>
         <Img
           src={petBoardingPhoto}
+          srcSet={servicePhotoSrcSet(petBoardingPhoto)}
+          sizes={SERVICE_PHOTO_SIZES}
           alt={t('services.petBoarding.photoAlt')}
           className="service-photo"
         />
@@ -72,6 +79,8 @@ export default function ServicesHub() {
         <div className="service-section">
           <Img
             src={petSittingPhoto}
+            srcSet={servicePhotoSrcSet(petSittingPhoto)}
+            sizes={SERVICE_PHOTO_SIZES}
             alt={t('services.petSitting.photoAlt')}
             className="service-photo order-2 lg:order-0"
           />
@@ -112,6 +121,8 @@ export default function ServicesHub() {
         </div>
         <Img
           src={dogWalkingPhoto}
+          srcSet={servicePhotoSrcSet(dogWalkingPhoto)}
+          sizes={SERVICE_PHOTO_SIZES}
           alt={t('services.dogWalking.photoAlt')}
           className="service-photo"
         />
@@ -190,6 +201,8 @@ export default function ServicesHub() {
                         <Img
                           key={index}
                           src={dogWalkingPool[index]}
+                          srcSet={servicePhotoSrcSet(dogWalkingPool[index])}
+                          sizes={GALLERY_PHOTO_SIZES}
                           alt={dogWalkingGalleryAlt[index]}
                           width={768}
                           height={1024}
