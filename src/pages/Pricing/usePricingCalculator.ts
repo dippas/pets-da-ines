@@ -26,7 +26,9 @@ export function usePricingCalculator() {
   const weekTotal = unitPrice * clampedTimes
 
   const unitTitleKey = isBoarding
-    ? 'perNight'
+    ? stay === 'half'
+      ? 'perHalfDay'
+      : 'perNight'
     : service === 'sitting'
       ? 'perVisit'
       : 'perWalk'

@@ -319,27 +319,27 @@
     "transport": {
       "r0_3": {
         "range": "0 km – 3 km",
-        "one": "€3.50",
-        "both": "€7"
+        "one": "3.50€",
+        "both": "7€"
       },
       "r3_7": {
         "range": "3.1 km – 7 km",
-        "one": "€5.50",
-        "both": "€11"
+        "one": "5.50€",
+        "both": "11€"
       },
       "r7_12": {
         "range": "7.1 km – 12 km",
-        "one": "€8",
-        "both": "€16"
+        "one": "8€",
+        "both": "16€"
       },
       "r12_20": {
         "range": "12.1 km – 20 km",
-        "one": "€12.50",
-        "both": "€25"
+        "one": "12.50€",
+        "both": "25€"
       },
       "r20plus": {
         "range": "More than 20 km",
-        "one": "€15 + €0.80/km extra",
+        "one": "15€ + 0.80€/km extra",
         "both": "On request"
       }
     },
@@ -361,6 +361,7 @@
       "nightsPerWeek": "Nights per week",
       "timesPerWeek": "Times per week",
       "perNight": "Price/night",
+      "perHalfDay": "Price/half day",
       "perVisit": "Price/visit",
       "perWalk": "Price/walk",
       "weekTotal": "Total/week",

@@ -1,5 +1,5 @@
 import { type KeyboardEvent, useRef, useState } from 'react'
-import { NavLink } from 'react-router'
+import { NavLink, useLocation } from 'react-router'
 import { useTranslations } from 'use-intl'
 import { useLocale } from '../../hooks/useLocale'
 import { cn } from '../../lib/cn'
@@ -19,12 +19,15 @@ const pillClass = ({ isActive }: { isActive: boolean }) =>
 export default function Nav() {
   const t = useTranslations()
   const locale = useLocale()
-  const [open, setOpen] = useState(false)
+  const { key } = useLocation()
+  const [openKey, setOpenKey] = useState<string | null>(null)
+  // tied to the history entry, so any navigation closes the menu
+  const open = openKey === key
   const toggleRef = useRef<HTMLButtonElement>(null)
 
   function closeOnEscape(event: KeyboardEvent<HTMLElement>) {
     if (event.key === 'Escape' && open) {
-      setOpen(false)
+      setOpenKey(null)
       toggleRef.current?.focus()
     }
   }
@@ -46,7 +49,7 @@ export default function Nav() {
         <Button
           ref={toggleRef}
           variant="bare"
-          onClick={() => setOpen((isOpen) => !isOpen)}
+          onClick={() => setOpenKey(open ? null : key)}
           ariaLabel={t('common.nav.menu')}
           ariaExpanded={open}
           ariaControls="mobile-menu"
@@ -72,7 +75,6 @@ export default function Nav() {
               key={link.to}
               to={link.to}
               end
-              onClick={() => setOpen(false)}
               className={({ isActive }) =>
                 cn(
                   'focus-ring border-b border-ink-subtle py-4 text-lg font-semibold',
