@@ -14,6 +14,10 @@ function photoUrl(slug: ServiceSlug, index: number): string {
   return `/services/${slug}/${slug}-${String(index + 1).padStart(2, '0')}.webp`
 }
 
+export function servicePhotoSrcSet(src: string): string {
+  return `${src.replace('.webp', '-384.webp')} 384w, ${src} 768w`
+}
+
 export function servicePhotoPool(slug: ServiceSlug): string[] {
   return Array.from({ length: PHOTO_COUNTS[slug] }, (_, index) =>
     photoUrl(slug, index),
