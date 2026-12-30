@@ -45,16 +45,16 @@ export default function Home() {
             className="h-hero-compact block w-full object-cover"
           />
         </div>
-        <div className="relative mx-4 -mt-12 rounded-4xl bg-white p-6 shadow-2xl sm:mx-6 sm:-mt-16 sm:p-10">
+        <div className="relative mx-4 -mt-12 rounded-4xl bg-white p-6 shadow-2xl md:mx-6 md:-mt-16 md:p-10">
           <Label tracking="eyebrow" className="mb-3">
             {t('home.eyebrow')}
           </Label>
-          <h1 className="mb-4 text-3xl leading-tight font-bold tracking-tight text-ink sm:text-4xl">
+          <h1 className="mb-4 text-3xl leading-tight tracking-tight text-ink md:text-4xl">
             {t('home.heading')}
           </h1>
           <p className="mb-4 text-lg prose">{t('home.body1')}</p>
           <p className="mb-6 text-base prose">{t('home.body2')}</p>
-          <div className="flex flex-col gap-3 sm:flex-row">
+          <div className="flex flex-col gap-3 md:flex-row">
             <Button variant="solid" to={WHATSAPP_HREF} className="flex-1">
               {t('common.cta.freeAssessment')}
             </Button>
@@ -70,7 +70,7 @@ export default function Home() {
           <Label tracking="eyebrow" className="mb-6">
             {t('home.eyebrow')}
           </Label>
-          <h1 className="mb-6 text-6xl leading-none font-bold tracking-tight text-ink">
+          <h1 className="mb-6 text-6xl leading-none tracking-tight text-ink">
             {t('home.heading')}
           </h1>
           <p className="mb-4 max-w-measure-sm text-xl prose">
@@ -104,33 +104,33 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden border-y border-navy-subtle bg-panel py-16 sm:py-20">
+      <section className="relative overflow-hidden border-y border-navy-subtle bg-panel py-16 md:py-20">
         <PawBlob className="pointer-events-none absolute -top-16 -right-20 size-72 rotate-12 opacity-50" />
-        <div className="relative mx-auto mb-10 max-w-6xl px-4 sm:px-8">
-          <h2 className="text-3xl font-bold text-ink sm:text-5xl">
+        <div className="relative mx-auto mb-10 max-w-6xl px-4 md:px-8">
+          <h2 className="text-3xl text-ink md:text-5xl">
             {t('home.services.heading')}
           </h2>
         </div>
-        <div className="relative mx-auto grid max-w-6xl gap-6 px-4 sm:px-8 lg:grid-cols-3">
+        <div className="relative mx-auto grid max-w-6xl gap-6 px-4 md:px-8 lg:grid-cols-3">
           {services.map((service) => (
             <ServiceCard key={service.slug} service={service} />
           ))}
         </div>
-        <div className="relative mx-auto mt-10 max-w-6xl px-4 sm:flex sm:flex-wrap sm:items-center sm:gap-3 sm:px-8">
+        <div className="relative mx-auto mt-10 max-w-6xl px-4 md:flex md:flex-wrap md:items-center md:gap-3 md:px-8">
           <Label
             tracking="badge"
-            className="mb-3 block text-navy-secondary sm:mb-0 sm:inline"
+            className="mb-3 block text-navy-secondary md:mb-0 md:inline"
           >
             {t('home.badges.allServices')}
           </Label>
-          <div className="flex flex-col gap-2 sm:contents">
-            <span className="badge-pill w-full text-center sm:w-auto">
+          <div className="flex flex-col gap-2 md:contents">
+            <span className="badge-pill w-full text-center md:w-auto">
               {t('home.badges.assessment')}
             </span>
-            <span className="badge-pill w-full text-center sm:w-auto">
+            <span className="badge-pill w-full text-center md:w-auto">
               {t('home.badges.updates')}
             </span>
-            <span className="badge-pill w-full text-center sm:w-auto">
+            <span className="badge-pill w-full text-center md:w-auto">
               {t('home.badges.pets')}
             </span>
           </div>
@@ -142,13 +142,13 @@ export default function Home() {
           className="pointer-events-none absolute -bottom-24 -left-20 size-80 rotate-12 opacity-20"
           color="var(--color-gold)"
         />
-        <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-8 sm:py-20">
+        <div className="relative mx-auto max-w-6xl px-4 py-16 md:px-8 md:py-20">
           <div className="mb-10">
             <Label tracking="eyebrow" className="mb-3 text-gold">
               {t('home.testimonials.eyebrow')}
             </Label>
             <div className="flex flex-wrap items-center gap-3">
-              <h2 className="text-3xl font-bold text-off-white sm:text-5xl">
+              <h2 className="text-3xl text-off-white md:text-5xl">
                 {t('home.testimonials.heading')}
               </h2>
               <CarouselNav />

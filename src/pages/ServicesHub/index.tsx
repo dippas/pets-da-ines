@@ -47,7 +47,7 @@ export default function ServicesHub() {
 
   return (
     <>
-      <div className="mx-auto max-w-6xl px-4 pt-12 pb-2 sm:px-8 sm:pt-16">
+      <div className="mx-auto max-w-6xl px-4 pt-12 pb-2 md:px-8 md:pt-16">
         <PageHeading>{t('services.hub.heading')}</PageHeading>
         <p className="max-w-measure text-lg prose">{t('services.hub.intro')}</p>
       </div>
@@ -128,18 +128,18 @@ export default function ServicesHub() {
         />
       </section>
 
-      <section className="relative overflow-hidden bg-indigo py-16 sm:py-16">
+      <section className="relative overflow-hidden bg-indigo py-16 md:py-16">
         <PawBlob
           className="pointer-events-none absolute -top-20 -left-15 size-70 -rotate-6 opacity-15"
           color="var(--color-off-white)"
         />
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-8">
+        <div className="relative mx-auto max-w-6xl px-4 md:px-8">
           <div className="mb-10">
             <Label tracking="eyebrow" className="mb-3 text-gold">
               {t('services.dogWalking.galleryEyebrow')}
             </Label>
             <div className="flex flex-wrap items-center gap-3">
-              <h2 className="text-3xl font-bold text-off-white sm:text-5xl">
+              <h2 className="text-3xl text-off-white md:text-5xl">
                 {t('services.dogWalking.galleryHeading')}
               </h2>
               <CarouselNav />
@@ -150,12 +150,12 @@ export default function ServicesHub() {
               {!galleryReady && (
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 grid grid-cols-2 gap-3 sm:grid-cols-4"
+                  className="absolute inset-0 grid grid-cols-2 gap-3 md:grid-cols-4"
                 >
                   {GALLERY_SKELETON_COLUMNS.map((column) => (
                     <div key={column} className="flex flex-col gap-3">
-                      <div className="aspect-3/4 w-full animate-pulse rounded-2xl bg-off-white/10" />
-                      <div className="aspect-3/4 w-full animate-pulse rounded-2xl bg-off-white/10" />
+                      <div className="aspect-3/4 w-full animate-pulse rounded-2xl bg-off-white-skeleton" />
+                      <div className="aspect-3/4 w-full animate-pulse rounded-2xl bg-off-white-skeleton" />
                     </div>
                   ))}
                 </div>

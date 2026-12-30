@@ -7,7 +7,7 @@ export default function TransportTable() {
 
   return (
     <div className="mb-16">
-      <h2 className="mb-2 text-2xl font-bold text-ink">
+      <h2 className="mb-2 text-2xl text-ink">
         {t('pricing.transportHeading')}
       </h2>
       <p className="mb-6 text-sm text-ink-muted">

@@ -35,10 +35,10 @@ export default function Contacts() {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-8 sm:py-16">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:px-8 md:py-16">
       <PageHeading className="mb-12">{t('contact.heading')}</PageHeading>
 
-      <div className="mb-4 grid gap-4 sm:grid-cols-3">
+      <div className="mb-4 grid gap-4 md:grid-cols-3">
         <Button
           to={WHATSAPP_HREF}
           className="contact-card relative overflow-hidden rounded-3xl bg-navy text-cream"
@@ -55,7 +55,7 @@ export default function Contacts() {
             <Label className="mb-2 block text-gold">
               {t('contact.whatsappLabel')}
             </Label>
-            <span className="block font-heading text-2xl font-semibold sm:text-3xl">
+            <span className="block font-heading text-2xl font-semibold md:text-3xl">
               {PHONE}
             </span>
           </span>
@@ -73,7 +73,7 @@ export default function Contacts() {
             <Label className="mb-2 block text-ink-muted">
               {t('contact.emailLabel')}
             </Label>
-            <span className="block font-heading text-xl font-medium wrap-break-word sm:text-2xl">
+            <span className="block font-heading text-xl font-medium wrap-break-word md:text-2xl">
               {EMAIL}
             </span>
           </span>
@@ -91,17 +91,17 @@ export default function Contacts() {
             <Label className="mb-2 block text-ink-muted">
               {t('contact.instagramLabel')}
             </Label>
-            <span className="block font-heading text-xl font-medium sm:text-2xl">
+            <span className="block font-heading text-xl font-medium md:text-2xl">
               {`@${INSTAGRAM_HANDLE}`}
             </span>
           </span>
         </Button>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4 md:grid-cols-2">
         <div className="card flex flex-col gap-4 p-8">
           <Label className="text-ink-muted">{t('contact.whereLabel')}</Label>
-          <span className="font-heading text-2xl leading-snug font-medium sm:text-3xl">
+          <span className="font-heading text-2xl leading-snug font-medium md:text-3xl">
             {STREET}
             <br />
             {`${POSTAL_CODE} ${CITY}`}

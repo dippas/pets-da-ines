@@ -9,7 +9,7 @@ export default function InstagramLink() {
   return (
     <Button
       to={INSTAGRAM_URL}
-      className="inline-flex size-11 items-center justify-center rounded-full text-ink hover:bg-white/60"
+      className="inline-flex size-11 items-center justify-center rounded-full text-ink hover:bg-white-muted"
     >
       <InstagramLogoIcon size={22} weight="light" />
       <span className="sr-only">{t('contact.instagramLabel')}</span>

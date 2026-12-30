@@ -20,7 +20,7 @@ export default function Footer() {
 
   return (
     <footer className="mt-auto bg-charcoal text-off-white-secondary">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-8 md:grid-cols-3 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:px-8 md:grid-cols-3 lg:grid-cols-4">
         <div className="md:col-span-3 lg:col-span-1">
           <Img
             src="/site/logo.webp"
@@ -84,7 +84,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-off-white-subtle">
-        <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-6 px-4 py-6 text-xs sm:px-8">
+        <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-6 px-4 py-6 text-xs md:px-8">
           <span>
             {t('common.footer.rights', { year: new Date().getFullYear() })}
           </span>

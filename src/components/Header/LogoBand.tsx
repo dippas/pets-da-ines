@@ -13,7 +13,7 @@ export default function LogoBand() {
   return (
     <Link
       to={homePath}
-      className="flex min-w-0 items-center gap-3 sm:gap-4"
+      className="flex min-w-0 items-center gap-3 md:gap-4"
       aria-current={pathname === homePath ? 'page' : undefined}
     >
       <Img
@@ -22,10 +22,10 @@ export default function LogoBand() {
         loading="eager"
         width={200}
         height={200}
-        className="size-14 shrink-0 rounded-full border-2 border-white/85 object-cover shadow-md sm:size-18"
+        className="size-14 shrink-0 rounded-full border-2 border-white-strong object-cover shadow-md md:size-18"
       />
       <span className="flex min-w-0 flex-col gap-1">
-        <span className="text-xl font-bold tracking-tight text-ink sm:text-3xl">
+        <span className="text-xl font-bold tracking-tight text-ink md:text-3xl">
           {t('common.brand.name')}
         </span>
         <span className="text-xs font-medium tracking-tagline text-ink-secondary uppercase">

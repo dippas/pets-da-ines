@@ -10,7 +10,7 @@ export default function PageHeading({ children, className }: PageHeadingProps) {
   return (
     <h1
       className={cn(
-        'mb-4 text-4xl font-bold tracking-tight text-ink sm:text-6xl',
+        'mb-4 text-4xl tracking-tight text-ink md:text-6xl',
         className,
       )}
     >
