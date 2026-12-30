@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.15](https://github.com/dippas/pets-da-ines/compare/v1.8.14...v1.8.15) (2026-12-30)
+
+### Refactoring
+
+* **components:** reuse shared components ([#52](https://github.com/dippas/pets-da-ines/issues/52)) ([5594dba](https://github.com/dippas/pets-da-ines/commit/5594dba6024af016d6eb2dbf642b49b0c319af0c))
+
 ## [1.8.14](https://github.com/dippas/pets-da-ines/compare/v1.8.13...v1.8.14) (2026-12-30)
 
 ### Refactoring
