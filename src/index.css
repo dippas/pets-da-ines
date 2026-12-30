@@ -15,7 +15,6 @@
   --color-lavender: oklch(95.44% 0.0175 279.06);
   --color-panel: oklch(95.71% 0.0162 278.51);
   --color-indigo: oklch(47.42% 0.199 272.12);
-  --color-indigo-light: oklch(66.73% 0.1605 276.4);
   --color-gold: oklch(85.92% 0.0777 86.63);
   --color-gold-dark: oklch(52% 0.109 87.67);
   --color-cream: oklch(97.07% 0.0027 286.35);
@@ -161,7 +160,7 @@
 }
 
 @utility btn-solid {
-  @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy px-8 py-4 text-sm font-bold text-cream hover:bg-indigo-light hover:text-off-white;
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy px-8 py-4 text-sm font-bold text-cream hover:bg-indigo hover:text-off-white;
 }
 
 @utility menu-bar {
@@ -189,7 +188,7 @@
 }
 
 @utility btn-link {
-  @apply font-semibold text-indigo hover:text-indigo-light;
+  @apply font-semibold text-indigo hover:text-navy;
 }
 
 @utility rounded-blob {
@@ -203,6 +202,7 @@
 @layer base {
   body {
     @apply m-0 bg-cream font-sans text-ink antialiased;
+    overflow-anchor: none;
   }
 
   h1,
@@ -212,7 +212,7 @@
   }
 
   a {
-    @apply text-indigo hover:text-indigo-light;
+    @apply text-indigo hover:text-navy;
   }
 }
 
@@ -241,15 +241,11 @@
 }
 
 .carousel-heading-nav {
-  @apply relative z-10 mb-4 flex justify-end gap-3;
-
-  @variant sm {
-    @apply absolute right-0 mb-0 -top-21.5;
-  }
+  @apply order-last ml-auto flex gap-3 sm:order-none;
 
   .swiper-button-prev,
   .swiper-button-next {
-    @apply static mt-0 border-ink-subtle bg-white hover:border-indigo;
+    @apply static mt-0 border-ink-subtle bg-white text-indigo hover:border-indigo;
   }
 }
 

@@ -1,8 +1,7 @@
-import type { CSSProperties, ReactElement } from 'react'
+import type { ReactElement } from 'react'
 import { A11y, Navigation } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { useTranslations } from 'use-intl'
-import CarouselNav from './CarouselNav'
 import 'swiper/css'
 import 'swiper/css/navigation'
 
@@ -15,14 +14,7 @@ export default function Carousel({ items, ariaLabel }: CarouselProps) {
   const t = useTranslations()
 
   return (
-    <section
-      aria-label={ariaLabel}
-      className="swiper-nav-light relative"
-      style={
-        { '--swiper-navigation-color': 'var(--color-indigo)' } as CSSProperties
-      }
-    >
-      <CarouselNav />
+    <section aria-label={ariaLabel} className="swiper-nav-light relative">
       <Swiper
         modules={[Navigation, A11y]}
         navigation={{
