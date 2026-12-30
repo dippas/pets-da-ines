@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.8.13](https://github.com/dippas/pets-da-ines/compare/v1.8.12...v1.8.13) (2026-12-30)
+
+### Refactoring
+
+* **pricing:** remove nested ternaries ([#51](https://github.com/dippas/pets-da-ines/issues/51)) ([3f8d9b8](https://github.com/dippas/pets-da-ines/commit/3f8d9b85b4c8ae2a19f492314934dd3f10ee7086))
+
+### Documentation
+
+* **readme:** correct page slugs and photo rotation ([#50](https://github.com/dippas/pets-da-ines/issues/50)) ([f1fa580](https://github.com/dippas/pets-da-ines/commit/f1fa580bc04db9546091f2a64af3b75216727b18))
+
 ## [1.8.12](https://github.com/dippas/pets-da-ines/compare/v1.8.11...v1.8.12) (2026-12-30)
 
 ### Refactoring
