@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.4](https://github.com/dippas/pets-da-ines/compare/v1.9.3...v1.9.4) (2026-12-31)
+
+### Bug Fixes
+
+* **booking:** update dates and cancellation ([#59](https://github.com/dippas/pets-da-ines/issues/59)) ([f86198c](https://github.com/dippas/pets-da-ines/commit/f86198c88304f15b030b3b01943e07d443d342e3))
+
 ## [1.9.3](https://github.com/dippas/pets-da-ines/compare/v1.9.2...v1.9.3) (2026-12-31)
 
 ### Bug Fixes
