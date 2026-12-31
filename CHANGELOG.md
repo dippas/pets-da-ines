@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.2](https://github.com/dippas/pets-da-ines/compare/v1.9.1...v1.9.2) (2026-12-31)
+
+### Refactoring
+
+* **styles:** simplify the stylesheet ([#57](https://github.com/dippas/pets-da-ines/issues/57)) ([8ccf765](https://github.com/dippas/pets-da-ines/commit/8ccf7652a8aaed4295c4fb094f5fa6a82875bad7))
+
 ## [1.9.1](https://github.com/dippas/pets-da-ines/compare/v1.9.0...v1.9.1) (2026-12-30)
 
 ### Bug Fixes
