@@ -364,10 +364,10 @@
       }
     },
     "highSeasonDates": [
-      "13/02 a 17/02",
-      "27/03 a 12/04",
+      "05/02 a 10/02",
+      "20/03 a 04/04",
       "01/06 a 15/09",
-      "28/11 a 08/12",
+      "27/11 a 08/12",
       "18/12 a 07/01"
     ],
     "calculator": {
@@ -434,7 +434,7 @@
         "lines": [
           "Mais de 15 dias de antecedência: devolução total do sinal.",
           "Entre 7 e 15 dias: retenção de 50% do valor do sinal.",
-          "Entre 3 e 7 dias: retenção de 100% do valor do sinal."
+          "Menos de 7 dias: retenção de 100% do valor do sinal."
         ]
       },
       "highSeasonLabel": "Épocas altas:"
