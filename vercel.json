@@ -11,6 +11,18 @@
       "schedule": "0 14 * * 1"
     }
   ],
+  "redirects": [
+    {
+      "source": "/en/servicos{/}?",
+      "destination": "/en/services",
+      "permanent": true
+    },
+    {
+      "source": "/en/condicoes-reserva{/}?",
+      "destination": "/en/booking-conditions",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
