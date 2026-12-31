@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.3](https://github.com/dippas/pets-da-ines/compare/v1.9.2...v1.9.3) (2026-12-31)
+
+### Bug Fixes
+
+* **vercel:** redirect two wrong English addresses ([#58](https://github.com/dippas/pets-da-ines/issues/58)) ([2cd22e2](https://github.com/dippas/pets-da-ines/commit/2cd22e2653bb8a888685708f3fabe81af0770552))
+
 ## [1.9.2](https://github.com/dippas/pets-da-ines/compare/v1.9.1...v1.9.2) (2026-12-31)
 
 ### Refactoring
