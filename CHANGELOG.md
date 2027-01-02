@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.9.5](https://github.com/dippas/pets-da-ines/compare/v1.9.4...v1.9.5) (2027-01-02)
+
+### Documentation
+
+* **license:** update year ([#60](https://github.com/dippas/pets-da-ines/issues/60)) ([4a9c6b2](https://github.com/dippas/pets-da-ines/commit/4a9c6b2107452ebd3c09fb8f78857f33daf2cc71))
+
+### Build System
+
+* **deps:** set bun version and minimum release age ([#61](https://github.com/dippas/pets-da-ines/issues/61)) ([c6f6c0e](https://github.com/dippas/pets-da-ines/commit/c6f6c0ea8c0da83ac805bc642576a42558f9c299))
+
 ## [1.9.4](https://github.com/dippas/pets-da-ines/compare/v1.9.3...v1.9.4) (2026-12-31)
 
 ### Bug Fixes
