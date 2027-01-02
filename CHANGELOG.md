@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.6](https://github.com/dippas/pets-da-ines/compare/v1.9.5...v1.9.6) (2027-01-02)
+
+### Build System
+
+* **deps:** update bun to 1.5.0 ([#62](https://github.com/dippas/pets-da-ines/issues/62)) ([66c8eac](https://github.com/dippas/pets-da-ines/commit/66c8eac71f2e22d728ba05f8459506d514935007))
+
 ## [1.9.5](https://github.com/dippas/pets-da-ines/compare/v1.9.4...v1.9.5) (2027-01-02)
 
 ### Documentation
